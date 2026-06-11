@@ -1,0 +1,661 @@
+<!DOCTYPE html><html class="dark" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Flex Protein - Nourish to Flourish</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&amp;family=Syne:wght@400;700;800&amp;family=Hanken+Grotesk:wght@400;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        :root {
+            /* Desktop colors by default */
+            --secondary-fixed: #f5e0bd;
+            --on-surface: #e5e2e1;
+            --inverse-primary: #476731;
+            --secondary-fixed-dim: #d8c4a2;
+            --on-primary: #1a3707;
+            --on-secondary: #3b2f17;
+            --tertiary-fixed: #e4e2e1;
+            --primary-container: #4b6b35;
+            --on-error-container: #ffdad6;
+            --surface-container-low: #1c1b1b;
+            --on-secondary-fixed-variant: #52452b;
+            --tertiary-fixed-dim: #c8c6c5;
+            --surface-variant: #353534;
+            --on-primary-container: #c4eaa7;
+            --surface-tint: #add190;
+            --error: #ffb4ab;
+            --on-surface-variant: #c3c8ba;
+            --on-tertiary: #303030;
+            --outline-variant: #43483e;
+            --secondary: #d8c4a2;
+            --outline: #8d9386;
+            --on-tertiary-fixed-variant: #474746;
+            --surface: #131313;
+            --on-secondary-container: #c9b695;
+            --inverse-on-surface: #313030;
+            --on-error: #690005;
+            --primary-fixed-dim: #add190;
+            --surface-bright: #3a3939;
+            --primary-fixed: #c8eeaa;
+            --secondary-container: #55472d;
+            --surface-container-lowest: #0e0e0e;
+            --on-background: #e5e2e1;
+            --on-tertiary-container: #e1dede;
+            --background: #131313;
+            --tertiary: #c8c6c5;
+            --on-primary-fixed-variant: #304e1c;
+            --on-secondary-fixed: #241a05;
+            --surface-container: #201f1f;
+            --surface-dim: #131313;
+            --on-tertiary-fixed: #1b1c1c;
+            --surface-container-high: #2a2a2a;
+            --inverse-surface: #e5e2e1;
+            --error-container: #93000a;
+            --surface-container-highest: #353534;
+            --tertiary-container: #636262;
+            --primary: #add190;
+            --on-primary-fixed: #0a2100;
+            --burlap-overlay: rgba(255, 255, 255, 0.05);
+        }
+
+        @media (max-width: 767px) {
+            :root {
+                /* Mobile overrides */
+                --inverse-on-surface: #313030;
+                --secondary-fixed-dim: #d8c4a2;
+                --tertiary-fixed: #e4e2e0;
+                --on-secondary-fixed-variant: #53452b;
+                --on-background: #e5e2e1;
+                --on-surface-variant: #c4c8ba;
+                --on-tertiary-fixed-variant: #474746;
+                --surface-container-highest: #353534;
+                --surface: #131313;
+                --inverse-surface: #e5e2e1;
+                --surface-variant: #353534;
+                --on-tertiary-fixed: #1b1c1b;
+                --outline: #8d9385;
+                --primary: #c8edaa;
+                --tertiary-fixed-dim: #c8c6c4;
+                --inverse-primary: #486731;
+                --surface-container: #201f1f;
+                --tertiary-container: #c8c6c4;
+                --surface-bright: #393939;
+                --primary-fixed-dim: #add190;
+                --on-primary-fixed: #0b2000;
+                --on-tertiary-container: #535251;
+                --primary-fixed: #c9eeaa;
+                --on-primary-container: #3c5a26;
+                --on-tertiary: #30302f;
+                --error-container: #93000a;
+                --secondary: #d8c4a2;
+                --outline-variant: #43483e;
+                --surface-dim: #131313;
+                --error: #ffb4ab;
+                --on-secondary-container: #c6b392;
+                --on-error: #690005;
+                --primary-container: #add190;
+                --on-surface: #e5e2e1;
+                --surface-container-lowest: #0e0e0e;
+                --secondary-fixed: #f5e0bc;
+                --tertiary: #e4e2e0;
+                --on-primary: #1b3706;
+                --surface-container-low: #1c1b1b;
+                --on-secondary-fixed: #241a05;
+                --surface-tint: #add190;
+                --surface-container-high: #2a2a2a;
+                --burlap-overlay: rgba(255, 255, 255, 0.05);
+                --background: #131313;
+                --on-primary-fixed-variant: #314e1c;
+                --secondary-container: #53452b;
+                --on-error-container: #ffdad6;
+                --on-secondary: #3b2f17;
+            }
+        }
+
+        body {
+            background-color: #131313;
+            background-image: url('data:image/svg+xml,%3Csvg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"%3E%3Cfilter id="noise"%3E%3CfeTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="4" stitchTiles="stitch"/%3E%3C/filter%3E%3Crect width="100" height="100" filter="url(%23noise)" opacity="0.05"/%3E%3C/svg%3E');
+            color: #e5e2e1;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        @media (min-width: 768px) {
+            .material-symbols-outlined {
+                font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 48;
+            }
+        }
+
+        .burlap-overlay {
+            background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+            opacity: 0.05;
+        }
+
+        .grain-texture {
+            background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+        }
+
+        .boxed-metric {
+            border: 1px solid rgba(173, 209, 144, 0.3);
+            background: rgba(25, 25, 25, 0.8);
+        }
+
+        .carbon-texture {
+            background-image: radial-gradient(#353534 1px, transparent 1px);
+            background-size: 4px 4px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "var(--inverse-on-surface)",
+                        "secondary-fixed-dim": "var(--secondary-fixed-dim)",
+                        "tertiary-fixed": "var(--tertiary-fixed)",
+                        "on-secondary-fixed-variant": "var(--on-secondary-fixed-variant)",
+                        "on-background": "var(--on-background)",
+                        "on-surface-variant": "var(--on-surface-variant)",
+                        "on-tertiary-fixed-variant": "var(--on-tertiary-fixed-variant)",
+                        "surface-container-highest": "var(--surface-container-highest)",
+                        "surface": "var(--surface)",
+                        "inverse-surface": "var(--inverse-surface)",
+                        "surface-variant": "var(--surface-variant)",
+                        "on-tertiary-fixed": "var(--on-tertiary-fixed)",
+                        "outline": "var(--outline)",
+                        "primary": "var(--primary)",
+                        "tertiary-fixed-dim": "var(--tertiary-fixed-dim)",
+                        "inverse-primary": "var(--inverse-primary)",
+                        "surface-container": "var(--surface-container)",
+                        "tertiary-container": "var(--tertiary-container)",
+                        "surface-bright": "var(--surface-bright)",
+                        "primary-fixed-dim": "var(--primary-fixed-dim)",
+                        "on-primary-fixed": "var(--on-primary-fixed)",
+                        "on-tertiary-container": "var(--on-tertiary-container)",
+                        "primary-fixed": "var(--primary-fixed)",
+                        "on-primary-container": "var(--on-primary-container)",
+                        "on-tertiary": "var(--on-tertiary)",
+                        "error-container": "var(--error-container)",
+                        "secondary": "var(--secondary)",
+                        "outline-variant": "var(--outline-variant)",
+                        "surface-dim": "var(--surface-dim)",
+                        "error": "var(--error)",
+                        "on-secondary-container": "var(--on-secondary-container)",
+                        "on-error": "var(--on-error)",
+                        "primary-container": "var(--primary-container)",
+                        "on-surface": "var(--on-surface)",
+                        "surface-container-lowest": "var(--surface-container-lowest)",
+                        "secondary-fixed": "var(--secondary-fixed)",
+                        "tertiary": "var(--tertiary)",
+                        "on-primary": "var(--on-primary)",
+                        "surface-container-low": "var(--surface-container-low)",
+                        "on-secondary-fixed": "var(--on-secondary-fixed)",
+                        "surface-tint": "var(--surface-tint)",
+                        "surface-container-high": "var(--surface-container-high)",
+                        "burlap-overlay": "var(--burlap-overlay)",
+                        "background": "var(--background)",
+                        "on-primary-fixed-variant": "var(--on-primary-fixed-variant)",
+                        "secondary-container": "var(--secondary-container)",
+                        "on-error-container": "var(--on-error-container)",
+                        "on-secondary": "var(--on-secondary)"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "section-padding": "96px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "metric-value": ["Space Grotesk"],
+                        "display-lg": ["Syne"],
+                        "label-bold": ["Space Grotesk"],
+                        "headline-xl": ["Syne"],
+                        "footer-link": ["Space Grotesk"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-xl-mobile": ["Syne"]
+                    },
+                    "fontSize": {
+                        "metric-value": ["24px", { "lineHeight": "24px", "fontWeight": "700" }],
+                        "display-lg": ["72px", { "lineHeight": "76px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "700" }],
+                        "headline-xl": ["48px", { "lineHeight": "52px", "fontWeight": "700" }],
+                        "footer-link": ["14px", { "lineHeight": "20px", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-xl-mobile": ["36px", { "lineHeight": "40px", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="antialiased min-h-screen flex flex-col pt-16 md:pt-0 pb-24 md:pb-0 bg-background text-on-background font-body-lg text-body-lg overflow-x-hidden selection:bg-primary selection:text-on-primary">
+<!-- TopAppBar (Mobile Only) -->
+<header class="fixed top-0 w-full z-50 bg-surface/95 backdrop-blur-md border-b border-primary/20 flex justify-between items-center px-margin-mobile h-16 transition-all duration-300 md:hidden">
+<button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity active:scale-95 duration-150 p-2 -ml-2">
+<span class="material-symbols-outlined text-[28px]">menu</span>
+</button>
+<div class="font-headline-xl-mobile text-headline-xl-mobile text-primary tracking-tighter uppercase leading-none">
+            FLEX
+        </div>
+<button aria-label="Cart" class="text-primary hover:opacity-80 transition-opacity active:scale-95 duration-150 p-2 -mr-2">
+<span class="material-symbols-outlined text-[28px]">shopping_cart</span>
+</button>
+</header>
+
+<!-- Desktop Navigation -->
+<nav class="fixed top-0 left-0 right-0 z-50 border-b border-primary/20 bg-background/95 backdrop-blur-md hidden md:block">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<span class="font-display-lg text-3xl md:text-4xl font-extrabold tracking-tighter text-primary">FLEX</span>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-primary font-bold border-b-2 border-primary pb-1 font-label-bold text-label-bold" href="#">Ingredients</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-bold text-label-bold" href="#">Benefits</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-bold text-label-bold" href="#">Story</a>
+<a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-300 font-label-bold text-label-bold" href="#">Reviews</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label-bold text-label-bold uppercase tracking-widest hover:scale-95 transition-transform active:opacity-80">
+                Shop Now
+            </button>
+</div>
+</nav>
+<main class="flex-grow w-full max-w-container-max mx-auto flex flex-col pt-0 md:pt-20">
+<!-- Mobile Hero Section -->
+<section class="relative w-full min-h-[85vh] flex flex-col justify-end px-margin-mobile pb-12 pt-8 overflow-hidden bg-surface-container-lowest isolate md:hidden">
+<!-- Background Elements -->
+<div class="absolute inset-0 z-0">
+<img alt="Female athlete drinking Flex Protein after a workout" class="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="A cinematic, high-contrast medium shot of a strong, fit woman drinking from a shaker bottle. The lighting is moody and dramatic with deep shadows, emphasizing her athletic physique and glowing skin. The background is slightly out of focus, showing a subtle hint of a modern, brutalist gym environment with earthy, natural tones. The overall aesthetic is raw, premium, and intense, reflecting a plant-based athletic lifestyle." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2voitgYk4XkQnNGV_bHGVlQfyOu0Wb-OzJUrNR6fj_DECoU_oNASoJeFkyH3OPzqwv1cJbF9ZwFTI7hyZnDF7gBr7k3zZEJh4NGTC4OaFw_F30jJ87XzXggFdzBjkPtsRDH5_zsteUuOs381PcTUpVJzi9BrOoXl5MwMml50DQB_KJdwYuWCU2GHCHKiYypSBbE7zXI-jnH12TBIHq-KCx_2bCrc3XU69ncdXSKzB6T5tvwgdvFata96HELU3bVYPFb5Fl5EXQDM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="absolute top-1/4 right-0 w-64 h-64 bg-primary rounded-full blur-[100px] opacity-20 z-0 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col items-start gap-6">
+<div class="flex flex-col gap-2">
+<span class="font-label-bold text-label-bold text-primary uppercase tracking-widest px-3 py-1 border border-primary/30 rounded-full inline-block w-fit bg-surface-container/50 backdrop-blur-sm">Plant-Based Power</span>
+<h1 class="font-display-lg text-[56px] leading-[60px] tracking-tighter text-on-surface uppercase">
+                        Nourish<br/>
+<span class="text-primary">To Flourish</span>
+</h1>
+</div>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-sm">
+                    Ethiopian vegan protein powder. 100% natural, raw ingredients for grounded strength and fast recovery.
+                </p>
+<!-- Product Shot Overlay -->
+<div class="w-full h-48 relative my-4 flex items-center justify-center">
+<img alt="Flex Protein Powder Bag" class="h-full object-contain drop-shadow-2xl z-20 hover:scale-105 transition-transform duration-500" data-alt="A striking product shot of a black matte pouch of vegan protein powder sitting on a dark, textured surface like asphalt or slate. The pouch features bold, brutalist green typography and a fierce, stylized green vegetable character illustration. The lighting is dramatic, casting deep shadows and highlighting the texture of the pouch and the raw, earthy powder spilling slightly onto the surface. High-end athletic supplement aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB42QGkSWWbdXyUwopQ9dw2LWlRA9Mx0OESJSa8lG7Be_XGYrKXZ0oWko2BRpWuZsgEabZCSza2_nsAhgl8tnJgUnih8mAwzPAPyAxiC4I41xoYcCFbRCaSuavBe0g6l0z0pw_j9Zqgp8_JhkQ0yjFgCBLATdSZmkrQkgxvbNKbmG5ebdj-oViyc6JdNLXGfLNUQJek0rck4xxDZpx2aEMP_ycC6b-Ul-v4wi0EzT3Q6Cs7N56EVvFnV_sIMlje7dsISXGrQkhv6vY"/>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-32 h-32 bg-primary/30 blur-3xl rounded-full z-10"></div>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-bold text-label-bold py-4 px-6 rounded border-2 border-primary uppercase tracking-widest hover:bg-transparent hover:text-primary transition-all duration-300 active:scale-95 flex items-center justify-center gap-2">
+<span>Get Your Flex</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</section>
+
+<!-- Metrics/Benefits Banner (Mobile Only) -->
+<section class="w-full bg-surface-container py-8 px-margin-mobile border-y border-outline-variant md:hidden">
+<div class="grid grid-cols-3 gap-unit">
+<div class="flex flex-col items-center justify-center text-center p-3 border border-primary/20 rounded bg-surface-container-low">
+<span class="font-metric-value text-metric-value text-primary">30g</span>
+<span class="font-label-bold text-[10px] text-on-surface-variant uppercase mt-1">Protein</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center p-3 border border-primary/20 rounded bg-surface-container-low">
+<span class="font-metric-value text-metric-value text-primary">0g</span>
+<span class="font-label-bold text-[10px] text-on-surface-variant uppercase mt-1">Sugar</span>
+</div>
+<div class="flex flex-col items-center justify-center text-center p-3 border border-primary/20 rounded bg-surface-container-low">
+<span class="font-metric-value text-metric-value text-primary">100%</span>
+<span class="font-label-bold text-[10px] text-on-surface-variant uppercase mt-1">Vegan</span>
+</div>
+</div>
+</section>
+
+<!-- Desktop Hero Section -->
+<section class="relative min-h-[90vh] flex items-center overflow-hidden hidden md:flex">
+<div class="absolute inset-0 z-0 grain-texture opacity-30"></div>
+<div class="absolute inset-0 bg-gradient-to-br from-surface-container-low via-transparent to-primary/10"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop w-full relative z-10 grid md:grid-cols-2 gap-12 items-center">
+<div class="order-2 md:order-1">
+<h2 class="text-primary font-headline-xl text-headline-xl md:text-display-lg font-display-lg leading-tight italic">
+                        Nourish to Flourish
+                    </h2>
+<p class="mt-6 text-on-surface-variant font-body-lg text-xl max-w-lg">
+                        Unleash your raw athletic potential with Ethiopian plant-based power. A synergy of soybean, flaxseed, and sesame crafted for the modern warrior.
+                    </p>
+<div class="mt-10 flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-4 font-label-bold text-lg uppercase tracking-tighter border-2 border-primary hover:bg-transparent hover:text-primary transition-all duration-300">
+                            Get Your FLEX
+                        </button>
+<button class="border-2 border-outline text-on-surface px-10 py-4 font-label-bold text-lg uppercase tracking-tighter hover:border-primary transition-all duration-300">
+                            Learn More
+                        </button>
+</div>
+<div class="mt-12 grid grid-cols-3 gap-4">
+<div class="boxed-metric p-4">
+<span class="block font-label-bold text-primary text-2xl">24g</span>
+<span class="text-on-surface-variant text-xs uppercase tracking-widest">Protein</span>
+</div>
+<div class="boxed-metric p-4">
+<span class="block font-label-bold text-primary text-2xl">100%</span>
+<span class="text-on-surface-variant text-xs uppercase tracking-widest">Vegan</span>
+</div>
+<div class="boxed-metric p-4">
+<span class="block font-label-bold text-primary text-2xl">0%</span>
+<span class="text-on-surface-variant text-xs uppercase tracking-widest">Chemicals</span>
+</div>
+</div>
+</div>
+<div class="order-1 md:order-2 flex justify-center relative">
+<div class="absolute -inset-4 bg-primary/20 blur-3xl rounded-full mix-blend-screen animate-pulse"></div>
+<img alt="Flex Protein Powder Packaging" class="relative z-10 w-full max-w-md drop-shadow-[0_35px_35px_rgba(75,107,53,0.4)] transform hover:rotate-3 transition-transform duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvIVKNMDDBaWCVBlLU1OPtuycAZgyFwafJyMtMyhrazWUAUn-JSWqLXfYPf5-M5u2FYx3pxo-KNSkbl72h7wU3hMuYswZOD8kld6N1t3AHefKE4SQXIj_reNcWwOpDfQAV5WPg8OU-xFi-ljZCpcBFBXS9fpLe5UJ0J5R5qQzbVn-OkVyPukoMvkWjvryDVNn6ZWVt2bZ437hVn3wfA8Qd6DP31C2l6DhPs2cscgE-CEHCN6UYCzjfLB_kdcN1iXrBVHvqpF6sECs">
+</div>
+</div>
+</section>
+<!-- Mobile Ingredients Bento Grid -->
+<section class="w-full py-section-padding px-margin-mobile flex flex-col gap-8 bg-surface md:hidden">
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface uppercase tracking-tight">What's Inside?</h2>
+<p class="font-body-lg text-on-surface-variant">Raw, unprocessed Ethiopian ingredients. No chemical preservatives.</p>
+</div>
+<div class="grid grid-cols-2 gap-unit">
+<!-- Ingredient 1 -->
+<div class="relative aspect-[4/5] rounded overflow-hidden border border-outline-variant group cursor-pointer bg-surface-container">
+<img alt="Soybeans" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity group-hover:scale-110 group-hover:opacity-80 transition-all duration-500" data-alt="A macro, high-contrast studio shot of dry, raw soybeans resting on a dark, textured slate surface. The lighting is dramatic, casting sharp shadows and highlighting the smooth, round texture of the beans against the gritty background. Moody, brutalist aesthetic with earthy green and deep black tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTFVpuc-yC5_Tag89vM8JW6h7fSUs95z0FO-5oeC13jcTLTYRPTcQV7Sa_uiaaciDvZc87qEGYbdR0u9DERquoujiNhbkpgj7yYIH5lDUGkj3dClYI794CpDTmCl5-fMLyWunQ8ClkrcgDn5DoPG-qCW9mtypGIDmfkaMGe5T4SqPYCo_wV0LQplJh1l214laUGdPvvxbTOlehyYtJTb3ePQP069MexmLcs1blBY33YloEP9F6vh1cpDevvKsEyJ34DZFlmOOU8wQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-3 w-full">
+<h4 class="font-label-bold text-label-bold text-primary uppercase">Soybean</h4>
+<p class="font-body-lg text-xs text-on-surface-variant mt-1">Complete protein</p>
+</div>
+</div>
+<!-- Ingredient 2 -->
+<div class="relative aspect-[4/5] rounded overflow-hidden border border-outline-variant group cursor-pointer bg-surface-container">
+<img alt="Flaxseed" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity group-hover:scale-110 group-hover:opacity-80 transition-all duration-500" data-alt="A close-up, highly detailed shot of raw brown flaxseeds piled organically on a rough, dark gray concrete surface. The lighting is harsh and directional, creating a sense of raw, unrefined texture. The color palette is restricted to deep browns, blacks, and subtle earthy greens. Brutalist, high-performance visual style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuByEz2_TsqyjpT5FetbY-GT0uIV3zJGLCfnOX4vMM8MoYu9uvGoldV7JcASa2HHSbQstS9EjcZaEIP2CjkmuZie82vNsB-OYAcCasrUQBLhlMFdk66n_COMCiJh_ppyO5y6sF6RRmiARAUS74D_CvsepRxBy3MXqJkUbdVHqfKwO4lf9P0W94JgWOhJOGju0QGqV2g07EPfNQ5RmGLMNsMEB1IZcydiEM0W0IuYDSJAqq6IpVIkgGJzVczhGHF4ZsIjKz-SOdB51Eo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-3 w-full">
+<h4 class="font-label-bold text-label-bold text-primary uppercase">Flaxseed</h4>
+<p class="font-body-lg text-xs text-on-surface-variant mt-1">Omega-3s</p>
+</div>
+</div>
+<!-- Ingredient 3 -->
+<div class="relative aspect-[4/5] rounded overflow-hidden border border-outline-variant group cursor-pointer bg-surface-container">
+<img alt="Sesame Seeds" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity group-hover:scale-110 group-hover:opacity-80 transition-all duration-500" data-alt="A striking, high-contrast overhead photograph of white and black sesame seeds scattered artfully across a piece of dark, worn metal or carbon fiber. The lighting highlights the tiny textures of the seeds against the stark, industrial background. Premium, aggressive athletic supplement imagery style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfIbj_7DsXstbZ6zjWxe_Qo8QdKBnXanpJr7997ytf5640lpbRpeMuyrZx--uNp_LIiC9wq-JtPQlx-nfk6VIpAkYbdwy5S6I6tKcAWwQhM0wngJkLPZ9g7XW6jDCl0QCDy969JvKID0NuWczXPrfq0sq93aYhK6M3R3mCEHmHCxsYPIF6zFvFCSvwvuwDtVMLvDx0XV8RSDUC3231f4eA9DG2k5kpzvDD6l6WYP6co6SMeUoyvIvd9LjoqTQFnuFyVnnDiqOm_1Q"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-3 w-full">
+<h4 class="font-label-bold text-label-bold text-primary uppercase">Sesame Seed</h4>
+<p class="font-body-lg text-xs text-on-surface-variant mt-1">Healthy fats</p>
+</div>
+</div>
+<!-- Ingredient 4 -->
+<div class="relative aspect-[4/5] rounded overflow-hidden border border-outline-variant group cursor-pointer bg-surface-container">
+<img alt="Peanuts" class="absolute inset-0 w-full h-full object-cover opacity-60 mix-blend-luminosity group-hover:scale-110 group-hover:opacity-80 transition-all duration-500" data-alt="A rugged, dramatic close-up of whole, raw peanuts still in their shells, resting on a dark, earthy background that resembles dry soil or crushed asphalt. The lighting is moody and intense, emphasizing the natural, unrefined origin of the ingredients. High contrast, dark mode aesthetic suitable for a hardcore vegan fitness brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtsHyceaG7zN2REaTyOFeAtmnbbvku9EFuJf8jDljZgyCiGsEXvr9krHshgjQ7fGmDpwXTIc2ug9RJC6yZPpSmdWGr1RXIzi-gcxahN8PLTqoyIrmHXc-gwxTZAaLAuvpdfElX51u5EHTyrtnWmZwNu44pWjSGMd8gluAOcdg8yURNT6cpnPGxzm3bnxgpPI0H3VHJjLyWaez6svIZ3j32pBjm2SOmh13uB7SQOmjVuv-WSPcOLuuFUJVbSNpfCckP6V-4kSJ5F_A"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-3 w-full">
+<h4 class="font-label-bold text-label-bold text-primary uppercase">Peanut</h4>
+<p class="font-body-lg text-xs text-on-surface-variant mt-1">Dense energy</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Desktop Ingredients Section -->
+<section class="py-24 bg-surface-container-lowest relative overflow-hidden hidden md:block">
+<div class="absolute inset-0 burlap-overlay"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="text-center mb-16">
+<h2 class="font-headline-xl text-headline-xl text-on-surface uppercase tracking-tight">What's Inside <span class="text-primary">FLEX</span>?</h2>
+<div class="h-1 w-24 bg-primary mx-auto mt-4"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Ingredient 1 -->
+<div class="group relative aspect-[4/5] overflow-hidden border border-outline-variant bg-surface-container-low p-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100" data-alt="Macro photography of raw organic soybeans in a rustic wooden bowl, emphasizing the earthy textures and natural plant-based protein source, captured in a moody dark-mode aesthetic with green accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCA8SGvn-juMZNX4jI_Q02T9-KCn0r9AwzOOlCHToX4Yo7PMwHjYSvcLVwDKMRLOSzQ74dc4KPoaEdqb6JBJ5GomEUe0iRGE4o15urFaoKDAMqqkTevtT4-3NdJp_eR71p_UnsJUXPyqQPpWQL3Y89sXbIBuZpGNAOEnG_qo5RxL7Q1x9kthEdEpAfNwlEI0m4ehSHPe0YxltQoBcgcGiQ5uNe2p8kVbZkIrqtcYbmi_qnP07GAvm3JeYxuwCvdLZ1zkXLWQxwQZf4">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<h3 class="font-label-bold text-xl text-primary uppercase">Soybean</h3>
+<p class="text-on-surface-variant text-sm mt-2">The complete protein foundation for muscle building.</p>
+</div>
+</div>
+<!-- Ingredient 2 -->
+<div class="group relative aspect-[4/5] overflow-hidden border border-outline-variant bg-surface-container-low p-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100" data-alt="Detailed close-up of golden brown flaxseeds on a dark, textured burlap surface. The lighting is low-key, highlighting the glossy sheen of the seeds and creating a sense of raw agricultural power consistent with the FLEX brand." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYPCq5zYZwRpx7PcjoFpzZjmJunhUaG5z19B0AhOJGqEw4CWAJfCSgNk5eye59G8_7o56wBX-7jzAKzanw9OHvECFHUQbw-e1p0h25R_wU1PJiDyEVg3tIalRh1xYqSfLRMzZ9n5i5jmeUHJhhZ00piQaKYqoKqh_wUopwn3hYFD00pZ90obGMPrkioJgEb9UNx9scIjskbqCKafzGCCmfvxDXDvM2nMWvhaRClVGaEY585mE-6H-QXJ_mIHylYxiMNVxrCSoN7IU">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<h3 class="font-label-bold text-xl text-primary uppercase">Flaxseed</h3>
+<p class="text-on-surface-variant text-sm mt-2">Omega-3 rich seeds for heart and joint health.</p>
+</div>
+</div>
+<!-- Ingredient 3 -->
+<div class="group relative aspect-[4/5] overflow-hidden border border-outline-variant bg-surface-container-low p-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100" data-alt="Sesame seeds scattered across a dark charcoal stone surface. The composition uses high contrast and dramatic lighting to evoke a rugged, premium feel. Green color accents tie the image to the plant-based health theme." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvLOIaF0cXq3p6eSTPd1O2ObZbiD8hnmg3HuW85zVw9Cvd0Ms1Zw2IJ_jE-MMVquYO4JMicxwlYEKcYmSp_4iy0dbrvC1YfYZ141dpmK5chyODlTXgMgWLHzzOKqzl3V7nqEQv3npkvgfYci1mDzXeu0Y2tWy1YKBCfFfoKrUD89lnjQ0C8uw6OquDgzAeikuLwh6K6EHkEKRxIHxJpbQkXhXV7GWTsjxN7uXw_YFg5HqamQPBt3v_WidIG3TEOw7ortPSLg0iS3s">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<h3 class="font-label-bold text-xl text-primary uppercase">Sesame</h3>
+<p class="text-on-surface-variant text-sm mt-2">Micro-nutrient dense power for metabolic support.</p>
+</div>
+</div>
+<!-- Ingredient 4 -->
+<div class="group relative aspect-[4/5] overflow-hidden border border-outline-variant bg-surface-container-low p-1">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60 group-hover:opacity-100" data-alt="A handful of raw peanuts in their shells resting on a dark wood background. The image style is brutalist and tactile, with sharp details and deep shadows that mirror the brand's grounded and reliable energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKp5-DB-k5Pi9kOr9SE0g5ACdQWsT58iISgcpK2mWy5y6LqW4PtKuAH3LBhf0gCBRzPRMpp3MqHQIt9RJTChXrboSBkxYFxMLRkvCUbsnYUMiUioO4vegfpoOdvKD2R7MLgrbvX7T5ogtmQ1CcKTxBuJUfQVfXI-g_HXFJ3juotAs69Bc5YLe-Ic9-H8xJqJ52NljxRDfNErH6usXrIO77Ijlv5KrK5hY124dQuVnaom60fwRhRFMLjRFh6sRg4vCT9sHj8-WeeoI">
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent flex flex-col justify-end p-6">
+<h3 class="font-label-bold text-xl text-primary uppercase">Peanut</h3>
+<p class="text-on-surface-variant text-sm mt-2">High-energy fats and proteins for sustained fuel.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Vertical Stack (Mobile Only) -->
+<section class="w-full py-section-padding px-margin-mobile flex flex-col gap-8 bg-surface-container-lowest md:hidden">
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile text-on-surface uppercase tracking-tight">Power Up<br/><span class="text-outline">Your Life</span></h2>
+<div class="flex flex-col gap-4">
+<!-- Benefit Card 1 -->
+<div class="flex items-start gap-4 p-5 rounded border border-outline-variant bg-surface-container-low relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-12 h-12 flex-shrink-0 rounded border border-primary/30 flex items-center justify-center text-primary bg-surface z-10">
+<span class="material-symbols-outlined text-[28px]">fitness_center</span>
+</div>
+<div class="flex flex-col z-10">
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-1">Muscle Gain &amp; Strength</h3>
+<p class="font-body-lg text-sm text-on-surface-variant">Fuel your workouts with complete plant proteins for maximum hypertrophy.</p>
+</div>
+</div>
+<!-- Benefit Card 2 -->
+<div class="flex items-start gap-4 p-5 rounded border border-outline-variant bg-surface-container-low relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-12 h-12 flex-shrink-0 rounded border border-primary/30 flex items-center justify-center text-primary bg-surface z-10">
+<span class="material-symbols-outlined text-[28px]">directions_run</span>
+</div>
+<div class="flex flex-col z-10">
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-1">Fast Recovery</h3>
+<p class="font-body-lg text-sm text-on-surface-variant">Rich in amino acids to repair tissue and reduce soreness post-training.</p>
+</div>
+</div>
+<!-- Benefit Card 3 -->
+<div class="flex items-start gap-4 p-5 rounded border border-outline-variant bg-surface-container-low relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-12 h-12 flex-shrink-0 rounded border border-primary/30 flex items-center justify-center text-primary bg-surface z-10">
+<span class="material-symbols-outlined text-[28px]">monitor_weight</span>
+</div>
+<div class="flex flex-col z-10">
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-1">Healthy Weight Gain</h3>
+<p class="font-body-lg text-sm text-on-surface-variant">Nutrient-dense calories to help you build solid mass naturally.</p>
+</div>
+</div>
+<!-- Benefit Card 4 -->
+<div class="flex items-start gap-4 p-5 rounded border border-outline-variant bg-surface-container-low relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+<div class="w-12 h-12 flex-shrink-0 rounded border border-primary/30 flex items-center justify-center text-primary bg-surface z-10">
+<span class="material-symbols-outlined text-[28px]">ramen_dining</span>
+</div>
+<div class="flex flex-col z-10">
+<h3 class="font-label-bold text-label-bold text-on-surface uppercase mb-1">Meal Replacement</h3>
+<p class="font-body-lg text-sm text-on-surface-variant">A balanced profile of macros to keep you full and energized on the go.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Desktop Benefits Section -->
+<section class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop hidden md:block">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<img alt="Flex Protein Smoothie Bowl" class="w-full aspect-square object-cover border-4 border-primary/30 transform -rotate-3 hover:rotate-0 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzCE-2-Ig3tPZYPQXx4Xw-ebiewMeC2ePi7nB-3upyNskdrtrn-OAZMVVxeKem8ATRTGxuktqIGRdaUNukHplqDrCLrGOoKHQb4zCzpehzRjbrIlRoGOuZt0_fBuFwGouGvuLSi_su2czVy6WukmbHC3gUH5VhO-PLjYAq9Tm9ZNSzQM9IqODnasYtNpRiU6lZBfb0RxnwXbqPc9_0RBFLsHGSfN8FQBHdmAzq2IjE4dmgVyIveQqSDQKyE8MnmxGPgf-9iDb3C2E">
+<div class="absolute -bottom-6 -right-6 bg-primary p-8 hidden md:block">
+<p class="font-headline-xl text-4xl text-on-primary leading-none">RAW<br>POWER</p>
+</div>
+</div>
+<div class="space-y-12">
+<div>
+<h2 class="font-headline-xl text-headline-xl uppercase tracking-tighter mb-4">Power Up Your Life</h2>
+<p class="text-on-surface-variant max-w-md">Engineered for those who respect the earth and their bodies equally. FLEX provides more than just protein; it provides a lifestyle of grounded strength.</p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 gap-y-10">
+<div class="flex gap-4 group">
+<div class="w-12 h-12 flex-shrink-0 bg-primary-container text-primary flex items-center justify-center border border-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</div>
+<div>
+<h4 class="font-label-bold text-primary uppercase mb-1">Muscle Recovery</h4>
+<p class="text-sm text-on-surface-variant">Rapid amino acid delivery to repair fibers after intense sessions.</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-12 h-12 flex-shrink-0 bg-primary-container text-primary flex items-center justify-center border border-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+</div>
+<div>
+<h4 class="font-label-bold text-primary uppercase mb-1">Healthy Weight</h4>
+<p class="text-sm text-on-surface-variant">Clean calories that support mass without the bloat of synthetics.</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-12 h-12 flex-shrink-0 bg-primary-container text-primary flex items-center justify-center border border-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<div>
+<h4 class="font-label-bold text-primary uppercase mb-1">Energy Boosting</h4>
+<p class="text-sm text-on-surface-variant">Complex carbs and fats for sustained endurance without crashes.</p>
+</div>
+</div>
+<div class="flex gap-4 group">
+<div class="w-12 h-12 flex-shrink-0 bg-primary-container text-primary flex items-center justify-center border border-primary group-hover:bg-primary group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">health_and_safety</span>
+</div>
+<div>
+<h4 class="font-label-bold text-primary uppercase mb-1">Daily Nutrition</h4>
+<p class="text-sm text-on-surface-variant">Vitamins and minerals sourced directly from the Ethiopian soil.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-32 relative text-center hidden md:block">
+
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="max-w-3xl mx-auto space-y-8">
+<h2 class="font-headline-xl text-headline-xl md:text-6xl uppercase tracking-tighter leading-none">Ready to unleash<br><span class="text-primary italic">The Beast?</span></h2>
+<p class="text-on-surface-variant font-body-lg text-xl">Join thousands of athletes who have switched to the pure, plant-powered strength of FLEX.</p>
+<div class="pt-6">
+<button class="group relative overflow-hidden bg-primary text-on-primary px-16 py-6 font-display-lg text-2xl uppercase tracking-tighter transition-transform active:scale-95">
+<span class="relative z-10">Get Your FLEX Now</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</button>
+<p class="mt-4 text-outline font-label-bold text-xs uppercase tracking-[0.3em]">Free Worldwide Shipping over $75</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center h-20 px-2 pb-safe bg-surface/95 backdrop-blur-md border-t border-primary/20 md:hidden">
+<button class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-xl px-4 py-1 active:scale-90 transition-transform duration-200">
+<span class="material-symbols-outlined mb-1">storefront</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Shop</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 px-4 py-1">
+<span class="material-symbols-outlined mb-1">fitness_center</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Training</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 px-4 py-1">
+<span class="material-symbols-outlined mb-1">eco</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Fuel</span>
+</button>
+<button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 duration-200 px-4 py-1">
+<span class="material-symbols-outlined mb-1">person</span>
+<span class="font-label-bold text-[10px] uppercase tracking-wider">Account</span>
+</button>
+</nav>
+
+<!-- Mobile Footer -->
+<footer class="flex flex-col items-center gap-unit py-section-padding px-margin-mobile text-center w-full bg-surface-container-lowest border-t border-outline-variant mb-20 md:hidden">
+<div class="font-label-bold text-label-bold text-primary uppercase tracking-widest mb-4">
+                FLEX
+            </div>
+<div class="flex flex-wrap justify-center gap-4 mb-6">
+<a class="font-footer-link text-footer-link text-on-surface-variant hover:text-primary underline transition-all" href="#">Privacy</a>
+<a class="font-footer-link text-footer-link text-on-surface-variant hover:text-primary underline transition-all" href="#">Terms</a>
+<a class="font-footer-link text-footer-link text-on-surface-variant hover:text-primary underline transition-all" href="#">Shipping</a>
+<a class="font-footer-link text-footer-link text-on-surface-variant hover:text-primary underline transition-all" href="#">Contact</a>
+</div>
+<p class="font-footer-link text-xs text-outline">
+                © 2024 FLEX PROTEIN. GROUNDED STRENGTH.
+            </p>
+</footer>
+</main>
+
+<!-- Desktop Footer -->
+<footer class="bg-surface-container-lowest border-t border-outline-variant hidden md:block">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="mb-8 md:mb-0 text-center md:text-left">
+<span class="font-headline-xl text-2xl text-on-surface block mb-2 uppercase">FLEX PROTEIN</span>
+<p class="text-on-surface-variant text-sm font-body-lg">© 2024 FLEX Protein. Raw Strength, Plant-Powered.</p>
+</div>
+<div class="flex flex-wrap justify-center gap-6 md:gap-10">
+<a class="text-on-surface-variant hover:text-primary-fixed underline transition-all font-label-bold text-label-bold" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant hover:text-primary-fixed underline transition-all font-label-bold text-label-bold" href="#">Terms of Service</a>
+<a class="text-on-surface-variant hover:text-primary-fixed underline transition-all font-label-bold text-label-bold" href="#">Contact Us</a>
+<a class="text-on-surface-variant hover:text-primary-fixed underline transition-all font-label-bold text-label-bold" href="#">Shipping Info</a>
+<a class="text-on-surface-variant hover:text-primary-fixed underline transition-all font-label-bold text-label-bold" href="#">Wholesale</a>
+</div>
+<div class="mt-8 md:mt-0 flex gap-4">
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">public</span>
+</a>
+<a class="w-10 h-10 border border-outline-variant flex items-center justify-center hover:border-primary hover:text-primary transition-all" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+</div>
+</div>
+</footer>
+
+<script>
+        // Scroll listeners for header and parallax effects
+        const mobileHeader = document.querySelector('header');
+        const desktopHeroImg = document.querySelector('img[alt="Flex Protein Powder Packaging"]');
+
+        window.addEventListener('scroll', () => {
+            const scroll = window.scrollY;
+
+            // Mobile header shadow
+            if (mobileHeader) {
+                if (scroll > 10) {
+                    mobileHeader.classList.add('shadow-lg');
+                } else {
+                    mobileHeader.classList.remove('shadow-lg');
+                }
+            }
+
+            // Desktop parallax effect
+            if (desktopHeroImg && window.innerWidth >= 768) {
+                desktopHeroImg.style.transform = `translateY(${scroll * 0.1}px) rotate(${3 + scroll * 0.01}deg)`;
+            }
+        });
+    </script>
+</body></html>
